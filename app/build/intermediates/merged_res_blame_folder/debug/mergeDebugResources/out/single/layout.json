@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0.0\\com.pubg.paoshou.app-mergeDebugResources-36:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0.0\\com.pubg.paoshou.app-main-39:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.pubg.paoshou.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.pubg.paoshou.app-main-39:/layout/activity_main.xml"
+    }
+]

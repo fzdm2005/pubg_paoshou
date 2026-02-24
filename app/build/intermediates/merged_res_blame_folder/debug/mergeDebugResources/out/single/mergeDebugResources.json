@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0.0\\com.pubg.paoshou.app-debug-37:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0.0\\com.pubg.paoshou.app-main-39:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0.0\\com.pubg.paoshou.app-debug-37:\\drawable-nodpi_marker_me.png.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0.0\\com.pubg.paoshou.app-main-39:\\drawable-nodpi\\marker_me.png"
+    },
+    {
+        "merged": "com.pubg.paoshou.app-debug-37:/layout_activity_main.xml.flat",
+        "source": "com.pubg.paoshou.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0.0\\com.pubg.paoshou.app-debug-37:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0.0\\com.pubg.paoshou.app-main-39:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0.0\\com.pubg.paoshou.app-debug-37:\\drawable-nodpi_marker_my_mark.png.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0.0\\com.pubg.paoshou.app-main-39:\\drawable-nodpi\\marker_my_mark.png"
+    }
+]

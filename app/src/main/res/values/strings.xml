@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PUBG 迫击炮测距</string>
+    <string name="take_photo">拍照识别</string>
+    <string name="analyzing">分析中…</string>
+    <string name="tap_to_select_me">点击地图上「我」的标点</string>
+    <string name="distance_format">距离：%1$.0f 米</string>
+    <string name="no_mark_found">未检测到您的标记点</string>
+    <string name="no_grid">未识别到网格，无法计算距离</string>
+    <string name="ruler_first">请点击 100m 标尺的第一个端点（可双指放大）</string>
+    <string name="ruler_second">请点击 100m 标尺的第二个端点</string>
+    <string name="tap_my_point">请点选「我」的位置</string>
+    <string name="tap_target_point">请点选目标点</string>
+    <string name="tap_to_update_target">点击图上任意点可更新目标距离</string>
+    <string name="btn_retake_photo">重新拍照</string>
+    <string name="btn_remark_ruler">重新标尺</string>
+    <string name="btn_remark_my_point">重新标记我的点</string>
+    <string name="btn_remark_target">重新标记目标点</string>
+</resources>

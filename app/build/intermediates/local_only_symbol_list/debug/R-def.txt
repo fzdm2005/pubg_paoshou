@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color primary
+color primary_dark
+color white
+drawable ic_launcher
+id btn_capture
+id camera_container
+id distance_text
+id overlay
+id photo_result
+id preview_view
+id progress
+id status_text
+layout activity_main
+string analyzing
+string app_name
+string distance_format
+string no_grid
+string no_mark_found
+string take_photo
+string tap_to_select_me
+style Theme.PubgPaoshou
